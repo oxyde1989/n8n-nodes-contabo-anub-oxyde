@@ -12,21 +12,11 @@
 > Upstream repository declared by the original package:
 > https://github.com/contabo/n8n-nodes-contabo-anub
 
-# n8n-nodes-contabo
+# n8n-nodes-contabo-anub-oxyde
 
-<div align="center">
+Fork of the Contabo community node for [n8n](https://n8n.io), maintained by Oxyde.
 
-![Contabo Logo](https://raw.githubusercontent.com/contabo/n8n-nodes-contabo-anub/main/nodes/Contabo/contabo.svg)
-
-**Official Contabo community node for [n8n](https://n8n.io)**
-
-Manage your Contabo VPS, VDS, Object Storage, Private Networks, Firewalls, and more — all from your n8n workflows.
-
-[![npm version](https://img.shields.io/npm/v/n8n-nodes-contabo-anub.svg)](https://www.npmjs.com/package/n8n-nodes-contabo-anub)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![n8n community node](https://img.shields.io/badge/n8n-community%20node-orange)](https://docs.n8n.io/integrations/community-nodes/)
-
-</div>
+Package page: [ncnodes.com/package/n8n-nodes-contabo-anub](https://ncnodes.com/package/n8n-nodes-contabo-anub)
 
 ---
 
@@ -350,10 +340,3 @@ The **Custom Request ID** field is optional. Leave it blank — a UUID will be g
 ## 📄 License
 
 [MIT](LICENSE.md)
-
----
-
-## 🙏 Credits
-
-Built with the [n8n Node Starter](https://github.com/n8n-io/n8n-nodes-starter).  
-Uses the [Contabo API](https://api.contabo.com/) — see the official [API documentation](https://api.contabo.com/#section/Introduction).
