@@ -3,6 +3,11 @@
   "version": "0.0.9",
   "description": "Fork of n8n-nodes-contabo-anub: Contabo API node for n8n, with local fixes",
   "license": "MIT",
+  "homepage": "https://github.com/oxyde1989/n8n-nodes-contabo-anub-oxyde#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxyde1989/n8n-nodes-contabo-anub-oxyde.git"
+  },
   "keywords": [
     "n8n-community-node-package"
   ],
