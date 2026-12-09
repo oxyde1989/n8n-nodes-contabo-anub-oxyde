@@ -1,0 +1,31 @@
+{
+  "name": "n8n-nodes-contabo-anub-oxyde",
+  "version": "0.0.9",
+  "description": "Fork of n8n-nodes-contabo-anub: Contabo API node for n8n, with local fixes",
+  "license": "MIT",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "author": {
+    "name": "Antigravity",
+    "email": "support@contabo.com"
+  },
+  "contributors": [
+    {
+      "name": "Oxyde"
+    }
+  ],
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ContaboApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Contabo/Contabo.node.js"
+    ]
+  }
+}
